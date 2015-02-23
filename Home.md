@@ -1,0 +1,2 @@
+# Dentasoft Documentations
+Dentasoft Online knowledge base covering all topics from how-to, sites administration, to troubleshooting. Search or browse it to find answers to your questions. Or use other channels to communicate directly.
